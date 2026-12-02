@@ -1,13 +1,8 @@
 # Marrow
 
-<img width="100%" height="100%" alt="photo_2026-07-31_13-27-56" src="https://github.com/user-attachments/assets/eef7f428-8e28-4b4c-a4c6-4da80a4d7523" />
-
 > [!WARNING]
 > **This project is under active development.**
 > The current version may contain bugs, incomplete or non-functional features, and breaking changes without prior notice. Use at your own risk.
-
-> High-performance, zero-trust, post-quantum resilient desktop communication suite built with Rust, Tauri v2, and Preact.
-
 ---
 
 ## Security & Architectural Principles
@@ -83,60 +78,20 @@ Marrow does **not yet claim protection against**:
 
 | Layer | Technology | Status |
 | --- | --- | --- |
-| Frontend | Preact + TypeScript + Vite | Active |
-| Desktop Runtime | Tauri v2 | Active |
-| Core Engine | Rust | Active |
-| P2P Networking | libp2p | Active |
-| QUIC Transport | libp2p QUIC | Active |
+| Frontend | Preact + TypeScript + Vite |
+| Desktop Runtime | Tauri v2 |
+| Core Engine | Rust | 
+| P2P Networking | libp2p | 
+| QUIC Transport | libp2p QUIC | 
 | Relay Server | Quinn | Experimental |
-| Transport Security | libp2p Noise / QUIC TLS | Active |
-| Serialization | Serde + Bincode | Active |
-| Local Storage | redb + XChaCha20-Poly1305 | Active |
+| Transport Security | libp2p Noise / QUIC TLS | 
+| Serialization | Serde + Bincode | 
+| Local Storage | redb + XChaCha20-Poly1305 |
 | Local Search | Tantivy | Active, at-rest encryption pending |
-| Identity | Ed25519 | Active |
-| Key Exchange | X25519 + ML-KEM-768 | Active |
-| Session Security | Double Ratchet | Active, integration hardening pending |
-| Audio/Video | WebRTC + Opus | Planned |
-
----
-
-## Project Status & Engineering Metrics
-
-> **Status:** Experimental prototype  
-> **Production readiness:** Not yet claimed  
-> **Last reviewed:** YYYY-MM-DD
-
-| Area | Status | Current state |
-| --- | --- | --- |
-| Core Rust architecture | 🟢 Active | Modular workspace with separated crypto, protocol, storage, and networking crates |
-| Identity & cryptography | 🟡 Hardening | Ed25519, X25519, ML-KEM-768, XChaCha20-Poly1305 implemented |
-| Hybrid handshake | 🟡 Hardening | Hybrid primitives and session construction implemented; authentication and transcript binding pending |
-| Double Ratchet | 🟡 Integration | Ratchet primitives implemented; complete application-level integration pending |
-| Local storage | 🟡 Hardening | Encrypted records implemented; search-index protection and key lifecycle hardening pending |
-| P2P networking | 🟡 Experimental | libp2p TCP/QUIC stack implemented; relay architecture still under development |
-| Desktop client | 🟡 Incomplete | Core application flow exists; several UI components remain unfinished |
-| End-to-end verification | 🔴 Incomplete | Full Alice → Bob application-level E2E path is not yet covered |
-| Traffic-analysis resistance | 🔴 Experimental | Padding and jitter exist; effectiveness has not yet been independently evaluated |
-| External security review | ⚪ Not performed | No independent cryptographic/security audit has been completed |
-
-### Current Verification Metrics
-
-| Metric | Value | Verification |
-| --- | ---: | --- |
-| Rust tests | TBD | `cargo test --workspace` |
-| Frontend typecheck | TBD | CI |
-| Frontend production build | TBD | CI |
-| Full application E2E tests | 0 | Planned |
-| Fuzz targets | 0 | Planned |
-| Independent security audits | 0 | Not yet performed |
-| Published performance benchmarks | 0 | Planned |
-
-> Metrics are only published when they are reproducible from a documented command,
-> benchmark, or CI workflow. Unverified performance or security claims are intentionally
-> omitted.
-
-Detailed benchmark methodology and historical results will be maintained in
-`docs/benchmarks/`.
+| Identity | Ed25519 | 
+| Key Exchange | X25519 + ML-KEM-768 | 
+| Session Security | Double Ratchet | 
+| Audio/Video | WebRTC + Opus | 
 
 ---
 
